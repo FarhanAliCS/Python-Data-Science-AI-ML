@@ -26,5 +26,3 @@ print("        Students Merge on Student ID")
 print("="*40)
 merge = pd.merge(students , marks , on="Student_ID")
 print(merge)
-
-# It perform Inner Join By default . It join only common Common values from both dataframes
